@@ -1,9 +1,9 @@
 cask "herdr-desk" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.0.21"
-  sha256 arm:   "c2901785748913e2e9ca6f94301143b089603ed1e2fcb7f230644490db9c4a74",
-         intel: "bb519040873b2b53393b5e7fda16a96870095eac5e5d3e9e341bfed8f2b69401"
+  version "0.0.22"
+  sha256 arm:   "92cfceb9813573c3b81957aaccbd3fbfbb522e31e90354e1b5dde017f50773ab",
+         intel: "c1a288fd420ba1048c554e88578ea290875b3d237ae49ad7eb6490e8e020ab8f"
 
   url "https://github.com/eirsyl/homebrew-herdr-desk/releases/download/v#{version}/Herdr-Desk-#{version}-#{arch}.dmg"
   name "Herdr Desk"
