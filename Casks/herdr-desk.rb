@@ -1,13 +1,13 @@
 cask "herdr-desk" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.0.22"
-  sha256 arm:   "92cfceb9813573c3b81957aaccbd3fbfbb522e31e90354e1b5dde017f50773ab",
-         intel: "c1a288fd420ba1048c554e88578ea290875b3d237ae49ad7eb6490e8e020ab8f"
+  version "0.0.23"
+  sha256 arm:   "14fa25f9e6801ddcb80c6656492116fd798c2bd0d1cf57a5450630eb919382e1",
+         intel: "b0f64153cef5cd551c8769b2d9a5fe8b491ca440b99370f721cebecd00b72d51"
 
   url "https://github.com/eirsyl/homebrew-herdr-desk/releases/download/v#{version}/Herdr-Desk-#{version}-#{arch}.dmg"
   name "Herdr Desk"
-  desc "Desktop app for Herdr, the agent multiplexer"
+  desc "Run Claude Code agents side by side, each in its own worktree, on herdr-core"
   homepage "https://github.com/eirsyl/homebrew-herdr-desk"
 
   livecheck do
@@ -26,6 +26,7 @@ cask "herdr-desk" do
 
   zap trash: [
     "~/.herdr-desk",
+    "~/.local/state/herdr-core/herdr-desk",
     "~/Library/Application Support/Herdr Desk",
     "~/Library/Caches/no.sylliaas.herdr-desk",
     "~/Library/Logs/Herdr Desk",
